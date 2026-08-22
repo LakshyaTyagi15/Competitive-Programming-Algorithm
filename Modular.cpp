@@ -142,8 +142,8 @@ struct Modular {
         return os;
     }
     explicit constexpr operator bool() const { return x != 0; }
-    explicit constexpr operator T() const { return x; }
-    explicit constexpr operator long long() const { return x; }
+    template <typename U, enable_if_t<is_arithmetic_v<U> && !is_same_v<U, bool>, int> = 0>
+    explicit constexpr operator U() const { return static_cast<U>(x); }
 };
 
 // using ModType = int;
