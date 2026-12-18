@@ -1,5 +1,7 @@
 #include <bits/stdc++.h>
 
+using namespace std;
+
 template <typename T,
           auto Func = [](const T &a, const T &b) { return std::min(a, b); }>
 class SparseTable {
