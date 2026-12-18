@@ -1,0 +1,19 @@
+# Compiled files
+*.o
+*.obj
+*.exe
+*.out
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.pdb
+
+# Build directories
+build/
+cmake-build-*/
+
+# Local VS Code files; keep shared formatting settings
+.vscode/*
+!.vscode/settings.json
